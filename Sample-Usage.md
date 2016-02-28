@@ -12,7 +12,7 @@ NOTE: All up-to-date examples can be found here.
 
 Basic use in a Java App
 
-# Task 1: Compute the difference between to files and print its deltas
+# Task 1: Compute the difference between two files and print its deltas
 
 Solution:
 
